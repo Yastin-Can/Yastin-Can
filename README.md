@@ -1,81 +1,79 @@
-# 👋 ¡Hola! Me llamo Yastin 👨‍💻  
-### Estudiante de Ingeniería en Informática en la PUCV | Desarrollador Full‑Stack en formación
+# 👋 ¡Hola! Soy Yastin Villarroel Cancino 🦊
+### Desarrollador Frontend (React / TypeScript) & Full-Stack Junior (Python / Django / FastAPI)
+*Estudiante de Ingeniería en Informática (PUCV) • Técnico de Nivel Medio en Programación • Santiago / Valparaíso, Chile*
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/65/90/69/6590694d365cf69ac918b9438a4067c6.gif" width="100%" height="300px">
+  <img src="https://i.pinimg.com/originals/65/90/69/6590694d365cf69ac918b9438a4067c6.gif" width="100%" height="260px" style="object-fit: cover; border-radius: 12px;" alt="Fox Banner">
 </p>
 
-## 🧠 Sobre mí  
-Soy estudiante de **Ingeniería en Informática** en la Pontificia Universidad Católica de Valparaíso (PUCV), Chile. Combino mi formación universitaria con proyectos reales de software: desde algoritmos en **C** (curso CS50) hasta aplicaciones con **Flutter** y **React**. Me motiva trabajar en soluciones eficientes, limpias y con impacto social.
-
----
-
-## 🚀 Etapas actuales
-
-- 🎓 Cursando carrera de pregrado en PUCV: fortaleciendo lógica, algoritmos y estructuras de datos.
-- 💻 Completando curso de CS50 Harvard (PSets en C).
-- 📱 Desarrollando aplicaciones móviles/web con **React** y **Django**.
-- 🛠 Enfocado en escribir código modular, legible y altamente reutilizable.
-
----
-
-## ⚒️ Stack Tecnológico
-
-**Lenguajes**  
 <p align="center">
-  <img width="48" src="https://img.icons8.com/color/48/c-programming.png"/>
-  <img width="48" src="https://img.icons8.com/color/48/python--v1.png"/>
-  <img width="48" src="https://img.icons8.com/color/48/dart.png"/>
-  <img width="48" src="https://img.icons8.com/color/48/typescript.png"/>
-  <img width="48" src="https://img.icons8.com/fluency/48/javascript.png"/>
-  <img width="48" height="48" src="https://img.icons8.com/color/48/html-5--v1.png" alt="html-5--v1"/>
-  <img width="48" height="48" src="https://img.icons8.com/fluency/48/css3.png" alt="css3"/>
-</p>
-
-**Frameworks y herramientas**  
-<p align="center">
-  <img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-bold-tal-revivo/48/39ff14/external-django-a-high-level-python-web-framework-that-encourages-rapid-development-logo-bold-tal-revivo.png" alt="external-django-a-high-level-python-web-framework-that-encourages-rapid-development-logo-bold-tal-revivo"/>
-  <img width="48" height="48" src="https://img.icons8.com/fluency/48/flutter.png" alt="flutter"/>
-  <img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-react-a-javascript-library-for-building-user-interfaces-logo-color-tal-revivo.png" alt="React"/>  
-</p>
-
-**Bases de datos**  
-<p align="center">
-  <img width="66" src="https://img.icons8.com/color/96/mysql-logo.png"/>
+  <a href="https://www.linkedin.com/in/yastin-villarroel-cancino/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:yastinvillarroel2005@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://wa.me/56932171655" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+  </a>
 </p>
 
 ---
 
-## 🌟 Experiencia y Proyectos
-
-### 💼 Experiencia en Proyectos Reales
-- 👥 **Repartes** | **Desarrollador Full-Stack** Diseño de interfaz en **React** y desarrollo backend en **Django**. Gestión y administración de bases de datos con **Beekeeper Studio**.
-  
-- 🏃‍♂️ **ServiMatch** | **Diseñador UI/UX** Prototipado y desarrollo de la capa visual responsiva utilizando **Dart** / **Flutter**.
-
-- 🌐 **Desarrollo Web Freelance** Creación de sitios web corporativos (hoteles y restaurantes) optimizados para móviles y SEO local.
-
-### 🚀 Proyectos Destacados e Individuales
-- 🍎 **[Kiosco Saludable](https://github.com/Yastin-Can/KS)** – Plataforma educativa interactiva para promover hábitos alimenticios.
-- 💡 **[CS50 Mini‑Projects](https://github.com/code50/178800974)** – Solución de algoritmos complejos y estructuras de datos en **C** (Harvard).
+## 🧠 Sobre mí
+Soy estudiante de **Ingeniería en Informática** en la Pontificia Universidad Católica de Valparaíso (PUCV) y **Técnico de Nivel Medio en Programación**. Combino mi formación universitaria con experiencia práctica desarrollando interfaces en **React + TypeScript**, soporte backend en **Python (Django / FastAPI)** y proyectos propios que integran **IA** para resolver problemas reales.
 
 ---
 
-## 📈 Mis metas
+## 🚀 Proyectos Destacados
 
-- 🌐 Desarrollar proyectos completos en entornos reales
-- 📊 Contribuir a software open-source con código de calidad
-- 🎖 Realizar cursos, prácticas o proyectos en equipo durante la carrera
+- 🌱 **[Brotal (`brotal-core`)](https://github.com/brotal-study/brotal-core)** — *Open Source • Estudio Activo con IA*  
+  Plataforma **local-first** que convierte apuntes universitarios (`.pdf`, `.pptx`, `.docx`, `.md`) en árboles interactivos de habilidades con evaluación a ciegas, repetición espaciada, *Code Lab*, narración con voz neural sincronizada (`edge-tts`) y tutor conversacional.  
+  `Python (FastAPI)` · `React + Vite` · `SQLite (FTS5)` · `Ollama / Groq / Gemini API`
+
+- 💈 **[AuraCut](https://yastin-can.github.io/AuraCut/)** — *Descubrimiento Geolocalizado de Barberos*  
+  Prototipo funcional desplegado en GitHub Pages que conecta clientes según su tipo de cabello y estilo con barberos especializados en mapa, validado en terreno con barberos locales.  
+  `HTML5` · `CSS3` · `JavaScript` · `Mapas` · `GitHub Pages`
+
+- 🍎 **[Kiosco Saludable](https://github.com/Yastin-Can/KS)** — Plataforma educativa interactiva para promover hábitos alimenticios.
+- 💡 **[CS50 Mini-Projects](https://github.com/code50/178800974)** — Algoritmos y estructuras de datos en **C** (Harvard).
 
 ---
 
-## 📬 Contáctame
+## 💼 Experiencia
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yastin-villarroel/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/128/145/145807.png" width="30" alt="LinkedIn"></a>
-  <a href="mailto:yastinvillarroel2005@gmail.com" target="_blank"><img src="https://cdn-icons-png.flaticon.com/128/732/732200.png" width="30" alt="Email"></a>
-  <a href="https://wa.me/56932171655" target="_blank"><img src="https://cdn-icons-png.flaticon.com/128/15707/15707820.png" width="30" alt="WhatsApp"></a>
-</p>
+- 👥 **Repartes** | **Desarrollador Frontend / Full-Stack (Práctica Profesional)** *(Santiago, Dic 2024 – Mar 2025)*  
+  Desarrollo de interfaces en **React + TypeScript**, integración de recepción, almacenamiento y envío de mensajes de audio adaptando una librería open-source con API externa (**WaliAPI**), y apoyo en backend/BD con **Python (Django)** y **Beekeeper Studio**.
+
+- 🌐 **Desarrollo Web Freelance**  
+  Creación y despliegue de sitios web responsivos para negocios locales optimizados para móviles, WhatsApp y presencia en Google Maps.
+
+---
+
+## 🛠️ Stack Tecnológico
+
+**Frontend**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Backend & Datos**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+
+**Herramientas & Flujo**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 ---
 
